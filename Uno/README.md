@@ -4,22 +4,34 @@ A custom-designed Arduino UNO-compatible development board designed using EasyED
 
 ## Overview
 
-This project covers the complete hardware design of an Arduino UNO-compatible development board, including circuit schematic design, PCB layout, and manufacturing documentation.
+This project covers the hardware design of an Arduino UNO-compatible development board, including schematic design, PCB layout, and manufacturing documentation.
 
 ## Design & Development
 
 - Electronic circuit schematic
 - PCB layout and routing
 - Component selection and placement
-- Manufacturing file generation
+- Gerber manufacturing file generation
 - 3D PCB visualization
 
-## Project Documentation
+## 3D PCB Views
+
+Visual representations of the PCB design.
+
+![Arduino UNO 3D Perspective](./Images/uno-3d-perspective.png)
+
+![Arduino UNO Front View](./Images/uno-3d-front.png)
+
+![Arduino UNO Back View](./Images/uno-3d-back.png)
+
+![Arduino UNO PCB Layers](./Images/uno-pcb-layers.png)
+
+## Project Files
 
 | Directory | Contents |
 |---|---|
 | `Design-Files/Schematic/` | EasyEDA schematic source |
-| `Design-Files/PCB/` | PCB design source |
+| `Design-Files/PCB/` | PCB layout source |
 | `Manufacturing/Gerber/` | PCB manufacturing files |
 | `Manufacturing/BOM/` | Bill of Materials |
 | `Manufacturing/Pick-and-Place/` | Component placement data |
@@ -32,7 +44,9 @@ This project covers the complete hardware design of an Arduino UNO-compatible de
 
 ## Project Status
 
-The hardware design is complete. Project source files and manufacturing documentation will be added to this repository.
+The hardware design is complete. Design source files, manufacturing outputs, and 3D visualization assets are included in this repository.
+
+Physical production and hardware testing status will be documented separately.
 
 ## License
 
