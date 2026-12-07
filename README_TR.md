@@ -1,38 +1,50 @@
 # Arduino Klon Projeleri
 
-Arduino uyumlu geliştirme kartlarının elektronik devre tasarımı, PCB yerleşimi ve üretim dokümantasyonunu içeren açık kaynaklı donanım tasarım projeleri koleksiyonu.
+Elektronik donanım tasarımı, PCB yerleşimi ve üretim dokümantasyonuna odaklanan Arduino uyumlu geliştirme kartı projeleri koleksiyonu.
 
 ## Projeler
 
-### Arduino Nano Type-C
+### 1. Arduino Nano Type-C Klonu
 
 USB Type-C bağlantısına sahip, Arduino Nano uyumlu özel tasarım geliştirme kartı.
 
-**Proje kapsamında:**
-- Elektronik devre şeması
-- PCB tasarımı ve katman düzeni
-- Gerber üretim dosyaları
-- Malzeme listesi (BOM)
-- Pick and Place dosyaları
-- 3D PCB görselleri
-- İndirilebilir 3D model dosyaları
+- ATmega328P mikrodenetleyici
+- CH340 USB-seri dönüştürücü
+- USB Type-C bağlantısı
+- Özel PCB tasarımı
+- Üretim dokümantasyonu
+- 3D PCB modeli ve görselleri
 
 [Arduino Nano Type-C Projesini İncele](./Nano-Type-C/)
 
-### Planlanan Projeler
-- Arduino UNO Klonu
+### 2. Arduino UNO Klonu
+
+Özel olarak tasarlanmış Arduino UNO uyumlu geliştirme kartı.
+
+- Elektronik devre tasarımı
+- PCB yerleşimi ve yolların tasarımı
+- Gerber üretim dosyaları
+- BOM ve Pick & Place dokümantasyonu
+- 3D PCB görselleştirmesi ve modeli
+
+[Arduino UNO Projesini İncele](./Uno/)
+
+## Gelecek Projeler
+
 - Arduino MEGA Klonu
 
 ## Kullanılan Araçlar ve Teknolojiler
+
+- EasyEDA
 - Elektronik devre tasarımı
-- PCB tasarımı ve yerleşimi
+- PCB yerleşimi ve yolların tasarımı
 - Gerber dosyası oluşturma
-- BOM ve Pick and Place dokümantasyonu
-- 3D PCB modelleme ve görselleştirme
+- BOM ve Pick & Place dokümantasyonu
+- 3D PCB görselleştirme
 
 ## Proje Durumu
 
-Arduino Nano Type-C tasarım dosyaları ve üretim çıktıları dokümante edilmektedir. Fiziksel üretim ve donanım testlerinin durumu ayrıca belirtilecektir.
+Arduino Nano Type-C ve Arduino UNO tasarım projeleri bu depoda dokümante edilmiştir. Fiziksel üretim ve donanım testlerinin durumu ayrıca güncellenecektir.
 
 ## Dil Seçenekleri
 
@@ -41,4 +53,4 @@ Arduino Nano Type-C tasarım dosyaları ve üretim çıktıları dokümante edil
 
 ---
 
-Bağımsız bir donanım tasarım projesi olarak geliştirilmiştir.
+Bağımsız bir donanım tasarım portföyü olarak geliştirilmiştir.
