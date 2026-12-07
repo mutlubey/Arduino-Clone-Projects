@@ -1,0 +1,2 @@
+	EasyEDA schematic source files
+  
