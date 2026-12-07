@@ -1,45 +1,59 @@
 # Arduino Clone Projects
 
-A collection of custom-designed Arduino-compatible development boards, developed with a focus on hardware design, PCB layout, and manufacturing documentation.
-<p align="center">
-  <img src="./Nano-Type-C/Images/nano-type-c-3d-perspective.png" width="650" alt="Arduino Nano Type-C 3D PCB Design">
-</p>
+A collection of custom-designed Arduino-compatible development boards, focusing on electronic hardware design, PCB layout, and manufacturing documentation.
 
 <p align="center">
-  <em>Custom Arduino Nano Type-C PCB Design</em>
+  <img src="./Nano-Type-C/Images/nano-type-c-3d-perspective.png" width="600" alt="Arduino Nano Type-C">
 </p>
+
 ## Projects
 
-### Arduino Nano Type-C
+### 1. Arduino Nano Type-C Clone
 
 A custom Arduino Nano-compatible development board featuring a USB Type-C connector.
 
-**Project documentation includes:**
-- Schematic design
-- PCB layout
+- ATmega328P microcontroller
+- CH340 USB-to-serial interface
+- USB Type-C connectivity
+- Custom PCB design
+- Manufacturing documentation
+- 3D PCB model and renders
+
+[Explore Arduino Nano Type-C](./Nano-Type-C/)
+
+### 2. Arduino UNO Clone
+
+A custom-designed Arduino UNO-compatible development board.
+
+- Custom electronic circuit design
+- PCB layout and routing
 - Gerber manufacturing files
-- Bill of Materials (BOM)
-- Pick and Place files
-- 3D PCB views
+- BOM and Pick and Place documentation
+- 3D PCB visualization and model
 
-**Design files and documentation:** [Nano-Type-C](./Nano-Type-C/)
+[Explore Arduino UNO](./Uno/)
 
-### Upcoming Projects
-- Arduino UNO Clone
+## Upcoming Projects
+
 - Arduino MEGA Clone
 
 ## Tools & Technologies
+
+- EasyEDA
 - Electronic circuit design
-- PCB design and layout
+- PCB layout and routing
 - Gerber generation
 - BOM and Pick and Place documentation
+- 3D PCB visualization
 
 ## Project Status
-The Arduino Nano Type-C design files are being documented. Hardware testing and manufacturing status will be updated when available.
+
+Arduino Nano Type-C and Arduino UNO design projects are documented in this repository. Physical production and hardware testing status will be updated separately.
 
 ## Language
+
 - [Türkçe](./README_TR.md)
 
 ---
 
-Developed as an independent hardware design project.
+Developed as an independent hardware design portfolio.
