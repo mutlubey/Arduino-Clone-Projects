@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arduino Clone Projects</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      color: #172033;
+    }
+
+    header {
+      text-align: center;
+      padding: 42px 20px 20px;
+    }
+
+    header h1 {
+      margin-bottom: 10px;
+      font-size: 32px;
+    }
+
+    header p { color: #64748b; }
+
+    .slider {
+      position: relative;
+      max-width: 1000px;
+      margin: 25px auto;
+      padding: 0 55px;
+    }
+
+    .slide {
+      display: none;
+      text-align: center;
+      animation: fade 0.6s ease;
+    }
+
+    .slide.active { display: block; }
+
+    .slide img {
+      width: 100%;
+      max-height: 520px;
+      object-fit: contain;
+      background: white;
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    .slide h2 { margin: 20px 0 8px; }
+
+    .slide p { color: #64748b; }
+
+    .project-link {
+      display: inline-block;
+      margin: 12px;
+      padding: 11px 22px;
+      border-radius: 8px;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+    }
+
+    .arrow {
+      position: absolute;
+      top: 42%;
+      border: none;
+      border-radius: 50%;
+      width: 42px;
+      height: 42px;
+      background: #172033;
+      color: white;
+      font-size: 24px;
+      cursor: pointer;
+    }
+
+    .prev { left: 5px; }
+    .next { right: 5px; }
+
+    .dots {
+      text-align: center;
+      margin: 20px;
+    }
+
+    .dot {
+      display: inline-block;
+      width: 11px;
+      height: 11px;
+      margin: 5px;
+      border-radius: 50%;
+      background: #cbd5e1;
+      cursor: pointer;
+    }
+
+    .dot.active { background: #2563eb; }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #64748b;
+    }
+
+    @keyframes fade {
+      from { opacity: 0.4; }
+      to { opacity: 1; }
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 25px; }
+      .slider { padding: 0 42px; }
+      .slide img { padding: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Arduino Clone Projects</h1>
+    <p>Custom Arduino-compatible hardware designs</p>
+  </header>
+
+  <main class="slider">
+    <button class="arrow prev" onclick="changeSlide(-1)" aria-label="Previous">&#10094;</button>
+
+    <section class="slide active">
+      <img src="Nano-Type-C/Images/nano-type-c-3d-perspective.png"
+           alt="Arduino Nano Type-C 3D design">
+      <h2>Arduino Nano Type-C</h2>
+      <p>Custom Nano-compatible development board with USB Type-C.</p>
+      <a class="project-link" href="Nano-Type-C/">Explore Project</a>
+    </section>
+
+    <section class="slide">
+      <img src="Uno/Images/uno-3d-perspective.png"
+           alt="Arduino UNO 3D design">
+      <h2>Arduino UNO</h2>
+      <p>Custom Arduino UNO-compatible development board.</p>
+      <a class="project-link" href="Uno/">Explore Project</a>
+    </section>
+
+    <button class="arrow next" onclick="changeSlide(1)" aria-label="Next">&#10095;</button>
+  </main>
+
+  <div class="dots">
+    <span class="dot active" onclick="showSlide(0)"></span>
+    <span class="dot" onclick="showSlide(1)"></span>
+  </div>
+
+  <footer>
+    Open-source hardware design portfolio
+  </footer>
+
+  <script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll(".slide");
+    const dots = document.querySelectorAll(".dot");
+    let timer;
+
+    function showSlide(index) {
+      currentSlide = (index + slides.length) % slides.length;
+
+      slides.forEach((slide, i) => {
+        slide.classList.toggle("active", i === currentSlide);
+        dots[i].classList.toggle("active", i === currentSlide);
+      });
+
+      restartTimer();
+    }
+
+    function changeSlide(direction) {
+      showSlide(currentSlide + direction);
+    }
+
+    function restartTimer() {
+      clearInterval(timer);
+      timer = setInterval(() => showSlide(currentSlide + 1), 5000);
+    }
+
+    restartTimer();
+  </script>
+
+</body>
+</html>
